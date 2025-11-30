@@ -1,0 +1,6 @@
+<h1>Profile</h1>
+<p>Username: {{ profile.user.username }}</p>
+<p>Email: {{ profile.user.email }}</p>
+<p>Phone: {{ profile.phone }}</p>
+<p>Address: {{ profile.address }}</p>
+<a href="{% url 'profile_update' %}">Edit Profile</a>

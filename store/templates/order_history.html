@@ -1,0 +1,7 @@
+<h1>Orders</h1>
+{% for order in orders %}
+<p>Order ID: {{ order.id }} | Product: {{ order.product.name }} | Qty: {{ order.quantity }} | Status: {{ order.status }}</p>
+{% empty %}
+<p>No orders found</p>
+{% endfor %}
+</html>

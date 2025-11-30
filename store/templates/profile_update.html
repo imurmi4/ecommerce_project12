@@ -1,0 +1,6 @@
+<h1>Edit Profile</h1>
+<form method="post">{% csrf_token %}
+Phone: <input type="text" name="phone" value="{{ profile.phone }}"><br>
+Address: <textarea name="address">{{ profile.address }}</textarea><br>
+<button type="submit">Update</button>
+</form>
